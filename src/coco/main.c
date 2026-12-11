@@ -21,6 +21,13 @@ unsigned char error;
 byte rxBuf[2048];
 char url[256];
 
+#define POLL_QUIET     30   /* with proceed: ask anyway after this many jiffies */
+#define PROCEED_MISSES 3    /* unannounced reads in a row: proceed is given up */
+#define PROCEED_RATE   8    /* the line toggles every 2 * this ms while bytes wait */
+
+uint8_t net_dev, proceed, misses, more;
+word polled;
+
 void presskey(void)
 {
     printf("PRESS ANY KEY TO CLOSE...\n");
@@ -83,19 +90,36 @@ void close_connection(void)
 
 byte in(void)
 {
+    uint8_t told = more;
+    word now = getTimer();
+
+    if (!more && proceed)
+    {
+        if (network_proceed())
+            told = 1;
+        else if ((word) (now - polled) < POLL_QUIET)
+            return 0;
+    }
+    polled = now;
+    more = 0;
+
     network_status(url, &bytesWaiting, &conn, &error);
 
     if (!bytesWaiting)
-    {
-        network_status(url, &bytesWaiting, &conn, &error);
         return fn_error(error);
-    }
-    else if (bytesWaiting > sizeof(rxBuf))
+
+    if (bytesWaiting > sizeof(rxBuf))
     {
         bytesWaiting = sizeof(rxBuf);
+        more = 1;
     }
-    
-    network_read(url, rxBuf, bytesWaiting);
+
+    bytesWaiting = network_bus_read(net_dev, rxBuf, bytesWaiting);
+
+    if (told)
+        misses = 0;
+    else if (proceed && ++misses >= PROCEED_MISSES)
+        proceed = 0;
 
     // Bypass putchar(): the printf hook turns CR into newline, and the fake
     // cursor below would break VT52 sequences split across reads.
@@ -240,6 +264,12 @@ int main(void)
         hirestxt_close();
         return 1;
     }
+
+    net_dev = FUJI_DEVICEID_NETWORK + network_unit(url) - 1;
+    proceed = network_has_proceed();
+    if (proceed)
+        network_set_interrupt_rate(url, PROCEED_RATE);
+    polled = getTimer();
 
     network_status(url, &bytesWaiting, &conn, &error);
 

@@ -8,7 +8,7 @@ PLATFORMS += h89-cpm
 PLATFORMS += h89-hdos
 PLATFORMS += msx
 #PLATFORMS += rc2014
-PLATFORMS += vic20
+#PLATFORMS += vic20
 
 # You can run 'make <platform>' to build for a specific platform,
 # or 'make <platform>/<target>' for a platform-specific target.
@@ -27,10 +27,9 @@ SRC_DIRS = src src/%PLATFORM%
 # - a URL to a git repo
 # - empty which will use whatever is the latest
 # - undefined, no fujinet-lib will be used
-FUJINET_LIB = https://github.com/FozzTexx/fujinet-lib-experimental.git
+FUJINET_LIB = https://github.com/FujiNetWIFI/fujinet-lib.git
 
-# The H89's bus is only in fujinet-lib itself (not the experimental one);
-# release 5.1.1 is the first to ship H89 archives.
+# 5.1.1 is the first release with H89 archives.
 ifneq ($(filter h89-cpm h89-hdos,$(PLATFORM)),)
   FUJINET_LIB = 5.1.1
 endif

@@ -17,7 +17,6 @@ jobs:
           - adam
           - apple2
           - atari
-          - vic20
           - coco
           - h89-cpm
           - h89-hdos
@@ -31,7 +30,6 @@ jobs:
       - name: Build
         run: make ${{ matrix.platform }}/r2r
 
-      # PR case: normal artifact upload
       - name: Upload artifact for ${{ matrix.platform }}
         uses: actions/upload-artifact@v4
         with:

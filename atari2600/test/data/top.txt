@@ -1,0 +1,116 @@
+[?1h=[H[mtop - 12:00:00 up 3 days,  2:41,  1 user,  load average: 0.95, 0.25, 0.84[m[m[K
+[mTasks:[m[1m 112 [m[mtotal,[m[1m   1 [m[mrunning,[m[1m 111 [m[msleeping,[m[1m   0 [m[mstopped,[m[1m   0 [m[mzombie[m[K
+[m%Cpu(s):[m[1m  2.0 [m[mus,[m[1m  1.0 [m[msy,[m[1m  0.0 [m[mni,[m[1m 96.9 [m[mid[m[K
+[mMiB Mem :[m[1m   3906.2 [m[mtotal,[m[1m   1210.4 [m[mfree,[m[1m    804.1 [m[mused[m[K
+[mMiB Swap:[m[1m   1024.0 [m[mtotal,[m[1m   1024.0 [m[mfree,[m[1m      0.0 [m[mused.[m[K
+[K
+[m[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND     [m[K
+[m   3461 fuji      20   0   57683   9942   9013 S   0.5   2.3   0:48.61 fujinet [m[K
+[m   8336 fuji      20   0   23494   7138   4072 S   8.9   1.2   0:54.25 netcatd [m[K
+[m   3741 fuji      20   0   19901   2220   3647 S   5.4   2.5   0:24.46 syslogd [m[K
+[m   9670 fuji      20   0    5035    597   4908 S   7.6   1.6   0:32.05 netcatd [m[K
+[m   7707 fuji      20   0   79663   9293   5238 S   7.3   2.6   0:27.55 cron    [m[K
+[m   1020 fuji      20   0   33839   3333   6396 S   7.8   1.8   0:09.07 bbs     [m[K
+[m   1327 fuji      20   0   17492   9028   9089 S   6.4   0.1   0:26.27 ntpd    [m[K
+[m   9867 fuji      20   0   12873   9007   5454 S   0.9   2.4   0:26.90 postgres[m[K
+[m   9627 fuji      20   0   10808    763   5871 S   0.9   0.7   0:05.17 getty   [m[K
+[m   5800 fuji      20   0   80303   7247   5795 S   4.7   1.8   0:45.04 fujinet [m[K
+[m   2589 fuji      20   0   75395    233   8664 S   1.0   2.9   0:52.88 nginx   [m[K
+[m    645 fuji      20   0   77285   3098    658 S   6.3   2.4   0:03.37 redis   [m[K
+[m   2785 fuji      20   0    9390   4879   2867 S   8.1   0.2   0:55.04 netcatd [m[K
+[m   7035 fuji      20   0   72514    472   4633 S   4.4   2.8   0:41.80 mosquitt[m[K
+[m    574 fuji      20   0   14189   1916   3489 S   4.0   0.9   0:09.76 agetty  [m[K
+[m   6421 fuji      20   0   53669   5282   1435 S   4.6   2.0   0:46.19 fujinet [m[K
+[m    488 fuji      20   0   19853   6605   4070 S   2.9   0.6   0:20.55 nginx   [m[K[H[mtop - 12:00:01 up 3 days,  2:41,  1 user,  load average: 0.27, 0.84, 0.63[m[m[K
+[mTasks:[m[1m 112 [m[mtotal,[m[1m   1 [m[mrunning,[m[1m 111 [m[msleeping,[m[1m   0 [m[mstopped,[m[1m   0 [m[mzombie[m[K
+[m%Cpu(s):[m[1m  2.1 [m[mus,[m[1m  1.0 [m[msy,[m[1m  0.0 [m[mni,[m[1m 96.9 [m[mid[m[K
+[mMiB Mem :[m[1m   3906.2 [m[mtotal,[m[1m   1210.4 [m[mfree,[m[1m    804.1 [m[mused[m[K
+[mMiB Swap:[m[1m   1024.0 [m[mtotal,[m[1m   1024.0 [m[mfree,[m[1m      0.0 [m[mused.[m[K
+[K
+[m[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND     [m[K
+[m   4023 fuji      20   0    1883   8700   1742 S   0.9   0.6   0:48.12 telnetd [m[K
+[m   9198 fuji      20   0   97232   2300    719 S   8.7   2.9   0:46.69 sshd    [m[K
+[m   2788 fuji      20   0   69637   1006    970 S   3.5   1.6   0:26.95 cron    [m[K
+[m   5708 fuji      20   0   22989   3879   1071 S   4.9   0.9   0:26.24 agetty  [m[K
+[m   7270 fuji      20   0   77526   8170   5412 S   8.7   2.3   0:50.35 httpd   [m[K
+[m   9608 fuji      20   0   62977    904   4388 S   3.6   2.7   0:49.06 httpd   [m[K
+[m   3148 fuji      20   0   79482   4959   3907 S   8.8   1.7   0:32.91 redis   [m[K
+[m    560 fuji      20   0   80693   5345   3535 S   4.2   0.3   0:00.97 agetty  [m[K
+[m   1730 fuji      20   0    1142   1088   9865 S   6.8   2.8   0:51.09 telnetd [m[K
+[m   6308 fuji      20   0   90503   1472   5897 S   1.1   1.2   0:48.82 cron    [m[K
+[m   6940 fuji      20   0   34010   9889   4380 S   6.8   1.9   0:31.83 lobbyd  [m[K
+[m   6145 fuji      20   0   62213   3732   4465 S   1.3   0.3   0:48.70 syslogd [m[K
+[m   9365 fuji      20   0   47057   2332   8249 S   8.8   1.8   0:39.59 bbs     [m[K
+[m   7423 fuji      20   0   64235   4984   3754 S   6.3   1.3   0:28.61 cron    [m[K
+[m   2763 fuji      20   0   11343   4629   1353 S   5.4   1.7   0:52.84 cron    [m[K
+[m    628 fuji      20   0   14906   4518   4129 S   5.1   2.6   0:11.45 redis   [m[K
+[m   7316 fuji      20   0   56442   8431   3324 S   2.5   2.1   0:44.79 telnetd [m[K[H[mtop - 12:00:02 up 3 days,  2:41,  1 user,  load average: 0.70, 0.50, 0.38[m[m[K
+[mTasks:[m[1m 112 [m[mtotal,[m[1m   1 [m[mrunning,[m[1m 111 [m[msleeping,[m[1m   0 [m[mstopped,[m[1m   0 [m[mzombie[m[K
+[m%Cpu(s):[m[1m  2.2 [m[mus,[m[1m  1.0 [m[msy,[m[1m  0.0 [m[mni,[m[1m 96.9 [m[mid[m[K
+[mMiB Mem :[m[1m   3906.2 [m[mtotal,[m[1m   1210.4 [m[mfree,[m[1m    804.1 [m[mused[m[K
+[mMiB Swap:[m[1m   1024.0 [m[mtotal,[m[1m   1024.0 [m[mfree,[m[1m      0.0 [m[mused.[m[K
+[K
+[m[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND     [m[K
+[m   8097 fuji      20   0   85170   1196   7480 S   8.9   1.5   0:02.38 telnetd [m[K
+[m   6085 fuji      20   0   85042   8236   8428 S   3.2   1.1   0:41.91 netcatd [m[K
+[m   5641 fuji      20   0   98543   6902    545 S   6.7   0.0   0:10.94 ntpd    [m[K
+[m   6110 fuji      20   0   32588   9779   2384 S   4.6   2.8   0:37.65 ntpd    [m[K
+[m   6834 fuji      20   0   73843   1380   2444 S   6.6   0.0   0:33.90 nginx   [m[K
+[m   8184 fuji      20   0   21946   2439   9650 S   4.8   2.4   0:48.48 mosquitt[m[K
+[m   4309 fuji      20   0    7973   5161   6904 S   5.3   1.5   0:25.75 cron    [m[K
+[m   1026 fuji      20   0   60210   4587   2725 S   6.9   0.7   0:50.19 ntpd    [m[K
+[m   9355 fuji      20   0    4078   5905   8893 S   4.5   0.3   0:23.45 tnfsd   [m[K
+[m   6489 fuji      20   0   64498   4614   4832 S   7.5   0.9   0:48.63 httpd   [m[K
+[m   5160 fuji      20   0   83733   8895   4591 S   8.4   0.8   0:30.62 ntpd    [m[K
+[m   4832 fuji      20   0   89478   9768   1085 S   8.2   1.2   0:36.33 sshd    [m[K
+[m   3961 fuji      20   0   79067   3587   7920 S   6.1   0.2   0:38.46 telnetd [m[K
+[m   3280 fuji      20   0   64182   5687   1061 S   8.6   2.1   0:16.97 syslogd [m[K
+[m   8527 fuji      20   0   40908   7098   2789 S   8.8   1.6   0:57.04 mosquitt[m[K
+[m   3407 fuji      20   0    6283   9023   1047 S   6.5   1.0   0:12.46 mosquitt[m[K
+[m   6787 fuji      20   0   81241   4890    895 S   8.9   0.2   0:20.45 lobbyd  [m[K[H[mtop - 12:00:03 up 3 days,  2:41,  1 user,  load average: 0.59, 0.65, 0.00[m[m[K
+[mTasks:[m[1m 112 [m[mtotal,[m[1m   1 [m[mrunning,[m[1m 111 [m[msleeping,[m[1m   0 [m[mstopped,[m[1m   0 [m[mzombie[m[K
+[m%Cpu(s):[m[1m  2.3 [m[mus,[m[1m  1.0 [m[msy,[m[1m  0.0 [m[mni,[m[1m 96.9 [m[mid[m[K
+[mMiB Mem :[m[1m   3906.2 [m[mtotal,[m[1m   1210.4 [m[mfree,[m[1m    804.1 [m[mused[m[K
+[mMiB Swap:[m[1m   1024.0 [m[mtotal,[m[1m   1024.0 [m[mfree,[m[1m      0.0 [m[mused.[m[K
+[K
+[m[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND     [m[K
+[m   4455 fuji      20   0    4981   8977   4405 S   1.1   2.3   0:29.46 httpd   [m[K
+[m   7391 fuji      20   0   40507   7379   5593 S   2.7   2.0   0:19.34 nginx   [m[K
+[m   9843 fuji      20   0    2225   5825   1886 S   8.4   2.4   0:56.07 lobbyd  [m[K
+[m    860 fuji      20   0   94122   6334   3949 S   4.5   0.2   0:26.09 redis   [m[K
+[m   3727 fuji      20   0   99823   9650   8518 S   4.9   0.7   0:18.60 bbs     [m[K
+[m   4801 fuji      20   0   76888   2904   1592 S   0.2   0.3   0:18.18 telnetd [m[K
+[m   9952 fuji      20   0   88040   5631   4985 S   0.1   0.6   0:11.06 agetty  [m[K
+[m   4979 fuji      20   0   89825   7268   9060 S   8.4   0.6   0:12.71 httpd   [m[K
+[m   3106 fuji      20   0   10303   8376   2101 S   6.1   0.3   0:36.00 fujinet [m[K
+[m   7118 fuji      20   0   46318   3123   4360 S   5.3   2.5   0:00.50 httpd   [m[K
+[m   2496 fuji      20   0   57293   5958   8861 S   8.5   1.1   0:20.60 redis   [m[K
+[m   7488 fuji      20   0   40999   2219   3602 S   7.0   1.9   0:16.99 nginx   [m[K
+[m   9576 fuji      20   0   76716   6050   4039 S   5.8   0.4   0:03.76 agetty  [m[K
+[m   1145 fuji      20   0   48822   9798   7180 S   4.7   1.6   0:08.82 telnetd [m[K
+[m   9823 fuji      20   0   36288   5216   1520 S   6.1   2.8   0:21.65 mosquitt[m[K
+[m   3241 fuji      20   0   44424   3403   2986 S   7.8   2.7   0:50.49 nginx   [m[K
+[m   8328 fuji      20   0   67886   6104   1217 S   6.2   1.2   0:32.09 fujinet [m[K[H[mtop - 12:00:04 up 3 days,  2:41,  1 user,  load average: 0.01, 0.48, 0.36[m[m[K
+[mTasks:[m[1m 112 [m[mtotal,[m[1m   1 [m[mrunning,[m[1m 111 [m[msleeping,[m[1m   0 [m[mstopped,[m[1m   0 [m[mzombie[m[K
+[m%Cpu(s):[m[1m  2.4 [m[mus,[m[1m  1.0 [m[msy,[m[1m  0.0 [m[mni,[m[1m 96.9 [m[mid[m[K
+[mMiB Mem :[m[1m   3906.2 [m[mtotal,[m[1m   1210.4 [m[mfree,[m[1m    804.1 [m[mused[m[K
+[mMiB Swap:[m[1m   1024.0 [m[mtotal,[m[1m   1024.0 [m[mfree,[m[1m      0.0 [m[mused.[m[K
+[K
+[m[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND     [m[K
+[m   8332 fuji      20   0   84978   3249   8978 S   7.1   1.6   0:38.40 bbs     [m[K
+[m   7403 fuji      20   0   38466   3761   5359 S   0.5   0.1   0:11.36 cron    [m[K
+[m   8119 fuji      20   0   46208    433   9777 S   3.1   2.8   0:24.35 nginx   [m[K
+[m   1918 fuji      20   0   58822   5091   8619 S   5.2   1.2   0:19.43 redis   [m[K
+[m   3796 fuji      20   0   13146   8609    172 S   7.2   1.8   0:08.62 ntpd    [m[K
+[m   7924 fuji      20   0   75492   4027   4708 S   0.6   2.9   0:40.13 cron    [m[K
+[m    520 fuji      20   0   28902    915   5788 S   8.8   1.3   0:46.71 fujinet [m[K
+[m   6923 fuji      20   0   64344   7908   8796 S   3.1   1.4   0:16.36 postgres[m[K
+[m   2388 fuji      20   0   18542   7554   8907 S   1.2   2.9   0:41.94 sshd    [m[K
+[m   7983 fuji      20   0   70949   1082   3326 S   7.1   0.7   0:07.16 syslogd [m[K
+[m   8106 fuji      20   0   54819   8932   8064 S   8.7   2.4   0:56.64 redis   [m[K
+[m   3988 fuji      20   0   93605   9018   8754 S   7.8   1.1   0:10.21 postgres[m[K
+[m   1092 fuji      20   0   70795   9620   7576 S   1.6   1.2   0:56.17 ntpd    [m[K
+[m   3540 fuji      20   0   88468   6641   5446 S   8.1   0.9   0:53.97 getty   [m[K
+[m    725 fuji      20   0   40394   1963   6569 S   6.6   1.7   0:14.24 postgres[m[K
+[m    859 fuji      20   0   82674   7240   3471 S   8.9   0.5   0:19.17 syslogd [m[K
+[m   1254 fuji      20   0   94287   6335   7496 S   7.5   1.2   0:50.44 bbs     [m[K

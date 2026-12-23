@@ -34,6 +34,31 @@ ifneq ($(filter h89-cpm h89-hdos,$(PLATFORM)),)
   FUJINET_LIB = 5.1.1
 endif
 
+# The OSI Challenger 1P with the FujiNet card (src/osic1p): cc65, the card's
+# FujiBus pipe. Not in PLATFORMS: fujinet-lib's osic1p target is on the
+# tschak909 fork's osic1p-dev branch and in no release yet. `make osi-fnlib`
+# copies FNLIB_OSI_REV of a fujinet-lib checkout that has it into _cache/
+# and builds it there. One source, two programs: OSI_LAYOUT is the screen a
+# program draws, 24 (the stock 24x24) or 48 (the Series II's 48x12).
+# tools/osi/build.sh builds both and packs them with a boot track that picks
+# the one CONFIG's layout names (r2r/osic1p/nc.65d):
+#   make osi-fnlib
+#   make osic1p-dist
+# or one layout's program alone:
+#   make PLATFORMS=osic1p OSI_LAYOUT=48 osic1p
+OSI_LAYOUT ?= 24
+FNLIB_OSI ?= $(HOME)/Workspace/fujinet-lib
+FNLIB_OSI_REV ?= 31ccfb9
+FNLIB_OSI_SRC = _cache/fujinet-lib-osic1p
+ifeq ($(PLATFORM),osic1p)
+  FUJINET_LIB = $(CURDIR)/$(FNLIB_OSI_SRC)
+endif
+CFLAGS_EXTRA_OSIC1P = -Os -Cl -DOSI_LAYOUT=$(OSI_LAYOUT) $(NC_DEFS)
+LDFLAGS_EXTRA_OSIC1P = -C src/osic1p/netcat.cfg --start-addr 0x1000 \
+                       -m $(CURDIR)/build/nc-osic1p-$(OSI_LAYOUT).map \
+                       -Ln $(CURDIR)/build/nc-osic1p-$(OSI_LAYOUT).lbl
+EXECUTABLE_EXTRA_DEPS_OSIC1P = src/osic1p/netcat.cfg
+
 # Some platforms don’t use FUJINET_LIB; set this to allow builds to continue
 # even if the library isn’t present.
 FUJINET_LIB_OPTIONAL = 1
@@ -91,3 +116,17 @@ h89-cpm/r2r-post::
 	  -b $(notdir $(EXECUTABLE)) -o $(PRODUCT).h8d
 	python3 -I support/h89/cpm-dir-fixup.py $(R2R_PD)/$(PRODUCT).h8d
 	@echo "$(R2R_PD)/$(PRODUCT).h8d: B:$(PRODUCT_UPPER) [URL]"
+
+# The Challenger 1P's fujinet-lib (see OSI_LAYOUT above)
+.PHONY: osi-fnlib osic1p-dist
+osi-fnlib:
+	rm -rf $(FNLIB_OSI_SRC)
+	mkdir -p $(FNLIB_OSI_SRC)
+	git -C $(FNLIB_OSI) archive $(FNLIB_OSI_REV) | tar -x -C $(FNLIB_OSI_SRC)
+	git -C $(FNLIB_OSI) rev-parse --short $(FNLIB_OSI_REV) > $(FNLIB_OSI_SRC)/VERSION
+	MAKEFLAGS= $(MAKE) -C $(FNLIB_OSI_SRC) osic1p/r2r
+
+# both layouts and the boot track: r2r/osic1p/nc.65d
+osic1p-dist:
+	@[ -f $(FNLIB_OSI_SRC)/r2r/osic1p/fujinet.osic1p.lib ] || { echo "No $(FNLIB_OSI_SRC): run 'make osi-fnlib' first" >&2; exit 1; }
+	NC_DEFS='$(NC_DEFS)' tools/osi/build.sh
